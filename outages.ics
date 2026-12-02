@@ -18311,8 +18311,8 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Arbutus] (unresolved) Arbutus Systems Maintenance
 DTSTART;TZID=America/Toronto:20261123T195100
-DTEND;TZID=America/Toronto:20261203T135204
-DTSTAMP:20261202T185205Z
+DTEND;TZID=America/Toronto:20261203T144450
+DTSTAMP:20261202T194459Z
 UID:drac-incident-1789@status.alliancecan.ca
 CATEGORIES:UNPLANNED
 DESCRIPTION:Unresolved: This is an ongoing issue without a definitive end 
@@ -18345,7 +18345,7 @@ SUMMARY:[Fir] Problem with login nodes - Problème avec les noeuds de conn
  exion
 DTSTART;TZID=America/Toronto:20261124T132900
 DTEND;TZID=America/Toronto:20261124T183500
-DTSTAMP:20261130T174353Z
+DTSTAMP:20261202T194459Z
 UID:drac-incident-1791@status.alliancecan.ca
 CATEGORIES:UNPLANNED
 DESCRIPTION:Access to login nodes is disrupted. We are investigating.\n/ L
@@ -18358,7 +18358,7 @@ BEGIN:VEVENT
 SUMMARY:[Arbutus] Volume Slowness Solution - OS and Database Volume Type
 DTSTART;TZID=America/Toronto:20261125T230800
 DTEND;TZID=America/Toronto:20261126T230800
-DTSTAMP:20261130T174353Z
+DTSTAMP:20261202T194459Z
 UID:drac-incident-1793@status.alliancecan.ca
 CATEGORIES:UNPLANNED
 DESCRIPTION:The new high_performance volume type has been made available f
@@ -18383,12 +18383,25 @@ BEGIN:VEVENT
 SUMMARY:[Nextcloud] Outage - Panne
 DTSTART;TZID=America/Toronto:20261126T182100
 DTEND;TZID=America/Toronto:20261126T221200
-DTSTAMP:20261130T174353Z
+DTSTAMP:20261202T194459Z
 UID:drac-incident-1794@status.alliancecan.ca
 CATEGORIES:UNPLANNED
 DESCRIPTION:Nextcloud is currently offline. We are investigating and worki
  ng to restore service as soon as possible .\n\nhttps://status.alliancecan.
  ca/view_incident?incident=1794
 URL:https://status.alliancecan.ca/view_incident?incident=1794
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Arbutus] Arbutus Power Maintenance
+DTSTART;TZID=America/Vancouver:20261201T070000
+DTEND;TZID=America/Vancouver:20261201T170000
+DTSTAMP:20261202T194459Z
+UID:drac-incident-1796@status.alliancecan.ca
+CATEGORIES:SCHEDULED
+DESCRIPTION:UVic Data Centre Services will be performing power maintenance
+  on the facility that hosts the Arbutus Cloud on Tuesday December 1st from
+  7AM -  5PM Pacific. There is no impact expected during this maintenance 
+ window.\n\nhttps://status.alliancecan.ca/view_incident?incident=1796
+URL:https://status.alliancecan.ca/view_incident?incident=1796
 END:VEVENT
 END:VCALENDAR
