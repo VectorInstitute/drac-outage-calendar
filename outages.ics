@@ -18311,8 +18311,8 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Arbutus] (unresolved) Arbutus Systems Maintenance
 DTSTART;TZID=America/Toronto:20261123T195100
-DTEND;TZID=America/Toronto:20261204T054716
-DTSTAMP:20261203T104717Z
+DTEND;TZID=America/Toronto:20261204T064628
+DTSTAMP:20261203T114630Z
 UID:drac-incident-1789@status.alliancecan.ca
 CATEGORIES:UNPLANNED
 DESCRIPTION:Unresolved: This is an ongoing issue without a definitive end 
@@ -18403,5 +18403,46 @@ DESCRIPTION:UVic Data Centre Services will be performing power maintenance
   7AM -  5PM Pacific. There is no impact expected during this maintenance 
  window.\n\nhttps://status.alliancecan.ca/view_incident?incident=1796
 URL:https://status.alliancecan.ca/view_incident?incident=1796
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Arbutus] Arbutus OpenStack Updates
+DTSTART;TZID=America/Vancouver:20261203T063000
+DTEND;TZID=America/Vancouver:20261203T163000
+DTSTAMP:20261203T114630Z
+UID:drac-incident-1799@status.alliancecan.ca
+CATEGORIES:UNPLANNED
+DESCRIPTION:Arbutus will be updating OpenStack Components in the cloud Dec
+ ember 3rd between 6:30AM - 4:30PM Users may experience some short network 
+ disruptions as internal network components update\, but VMs are not being 
+ rebooted.\n\nhttps://status.alliancecan.ca/view_incident?incident=1799
+URL:https://status.alliancecan.ca/view_incident?incident=1799
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Arbutus] Arbutus Power Maintenance
+DTSTART;TZID=America/Vancouver:20261203T070000
+DTEND;TZID=America/Vancouver:20261203T170000
+DTSTAMP:20261203T114630Z
+UID:drac-incident-1798@status.alliancecan.ca
+CATEGORIES:SCHEDULED
+DESCRIPTION:UVic Data Centre Services will be performing power maintenance
+  on the facility that hosts the Arbutus Cloud on Thursday December 3rd fro
+ m 7AM -  5PM Pacific. There is no impact expected during this maintenance
+  window.\n\nhttps://status.alliancecan.ca/view_incident?incident=1798
+URL:https://status.alliancecan.ca/view_incident?incident=1798
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Narval] (unresolved) Problem with login nodes - Problème avec le
+ s noeuds de connexion
+DTSTART;TZID=America/Toronto:20261203T105400
+DTEND;TZID=America/Toronto:20261204T064628
+DTSTAMP:20261203T114630Z
+UID:drac-incident-1800@status.alliancecan.ca
+CATEGORIES:UNPLANNED
+DESCRIPTION:Unresolved: This is an ongoing issue without a definitive end 
+ date.\n\nAccess to login nodes is disrupted. We are investigating.\n/ L'ac
+ cès aux noeuds de connexion est interrompu. Nous investiguons actuellemen
+ t ce qui se passe.\n\nhttps://status.alliancecan.ca/view_incident?incident
+ =1800
+URL:https://status.alliancecan.ca/view_incident?incident=1800
 END:VEVENT
 END:VCALENDAR

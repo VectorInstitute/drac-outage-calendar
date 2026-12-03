@@ -5224,4 +5224,17 @@ DESCRIPTION:UVic Data Centre Services will be performing power maintenance
  window.\n\nhttps://status.alliancecan.ca/view_incident?incident=1796
 URL:https://status.alliancecan.ca/view_incident?incident=1796
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Arbutus] Arbutus Power Maintenance
+DTSTART;TZID=America/Vancouver:20261203T070000
+DTEND;TZID=America/Vancouver:20261203T170000
+DTSTAMP:20261203T114630Z
+UID:drac-incident-1798@status.alliancecan.ca
+CATEGORIES:SCHEDULED
+DESCRIPTION:UVic Data Centre Services will be performing power maintenance
+  on the facility that hosts the Arbutus Cloud on Thursday December 3rd fro
+ m 7AM -  5PM Pacific. There is no impact expected during this maintenance
+  window.\n\nhttps://status.alliancecan.ca/view_incident?incident=1798
+URL:https://status.alliancecan.ca/view_incident?incident=1798
+END:VEVENT
 END:VCALENDAR
