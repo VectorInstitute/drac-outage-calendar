@@ -18311,8 +18311,8 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Arbutus] (unresolved) Arbutus Systems Maintenance
 DTSTART;TZID=America/Toronto:20261123T195100
-DTEND;TZID=America/Toronto:20261204T124601
-DTSTAMP:20261203T174603Z
+DTEND;TZID=America/Toronto:20261204T135035
+DTSTAMP:20261203T185036Z
 UID:drac-incident-1789@status.alliancecan.ca
 CATEGORIES:UNPLANNED
 DESCRIPTION:Unresolved: This is an ongoing issue without a definitive end 
@@ -18408,8 +18408,8 @@ BEGIN:VEVENT
 SUMMARY:[Narval] (unresolved) Problem with login nodes - Problème avec le
  s noeuds de connexion
 DTSTART;TZID=America/Toronto:20261203T105400
-DTEND;TZID=America/Toronto:20261204T124601
-DTSTAMP:20261203T174603Z
+DTEND;TZID=America/Toronto:20261204T135035
+DTSTAMP:20261203T185036Z
 UID:drac-incident-1800@status.alliancecan.ca
 CATEGORIES:UNPLANNED
 DESCRIPTION:Unresolved: This is an ongoing issue without a definitive end 
