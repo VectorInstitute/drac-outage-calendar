@@ -18357,8 +18357,8 @@ BEGIN:VEVENT
 SUMMARY:[Arbutus] (unresolved) Volume Slowness Solution - OS and Database 
  Volume Type
 DTSTART;TZID=America/Toronto:20261125T230800
-DTEND;TZID=America/Toronto:20261206T114352
-DTSTAMP:20261205T164353Z
+DTEND;TZID=America/Toronto:20261206T124350
+DTSTAMP:20261205T174352Z
 UID:drac-incident-1793@status.alliancecan.ca
 CATEGORIES:UNPLANNED
 DESCRIPTION:Unresolved: This is an ongoing issue without a definitive end 
@@ -18409,8 +18409,8 @@ BEGIN:VEVENT
 SUMMARY:[Narval] (unresolved) Problem with login nodes - Problème avec le
  s noeuds de connexion
 DTSTART;TZID=America/Toronto:20261203T105400
-DTEND;TZID=America/Toronto:20261206T114352
-DTSTAMP:20261205T164353Z
+DTEND;TZID=America/Toronto:20261206T124350
+DTSTAMP:20261205T174352Z
 UID:drac-incident-1800@status.alliancecan.ca
 CATEGORIES:UNPLANNED
 DESCRIPTION:Unresolved: This is an ongoing issue without a definitive end 
