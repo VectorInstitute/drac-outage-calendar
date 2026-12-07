@@ -18357,8 +18357,8 @@ BEGIN:VEVENT
 SUMMARY:[Arbutus] (unresolved) Volume Slowness Solution - OS and Database 
  Volume Type
 DTSTART;TZID=America/Toronto:20261125T230800
-DTEND;TZID=America/Toronto:20261208T134345
-DTSTAMP:20261207T184346Z
+DTEND;TZID=America/Toronto:20261208T144622
+DTSTAMP:20261207T194629Z
 UID:drac-incident-1793@status.alliancecan.ca
 CATEGORIES:UNPLANNED
 DESCRIPTION:Unresolved: This is an ongoing issue without a definitive end 
@@ -18406,26 +18406,25 @@ DESCRIPTION:UVic Data Centre Services will be performing power maintenance
 URL:https://status.alliancecan.ca/view_incident?incident=1796
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[Narval] (unresolved) Problem with login nodes - Problème avec le
- s noeuds de connexion
+SUMMARY:[Narval] Problem with login nodes - Problème avec les noeuds de c
+ onnexion
 DTSTART;TZID=America/Toronto:20261203T105400
-DTEND;TZID=America/Toronto:20261208T134345
-DTSTAMP:20261207T184346Z
+DTEND;TZID=America/Toronto:20261207T144629
+DTSTAMP:20261207T194629Z
 UID:drac-incident-1800@status.alliancecan.ca
 CATEGORIES:UNPLANNED
-DESCRIPTION:Unresolved: This is an ongoing issue without a definitive end 
- date.\n\nAccess to login nodes is disrupted. We are investigating.\n/ L'ac
- cès aux noeuds de connexion est interrompu. Nous investiguons actuellemen
- t ce qui se passe.\n\nhttps://status.alliancecan.ca/view_incident?incident
- =1800
+DESCRIPTION:Access to login nodes is disrupted. We are investigating.\n/ L
+ 'accès aux noeuds de connexion est interrompu. Nous investiguons actuelle
+ ment ce qui se passe.\n\nhttps://status.alliancecan.ca/view_incident?incid
+ ent=1800
 URL:https://status.alliancecan.ca/view_incident?incident=1800
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Fir] Problem with login nodes - Problème avec les noeuds de conn
  exion
 DTSTART;TZID=America/Toronto:20261204T125400
-DTEND;TZID=America/Toronto:20261204T144349
-DTSTAMP:20261204T194349Z
+DTEND;TZID=America/Toronto:20261204T200900
+DTSTAMP:20261207T194629Z
 UID:drac-incident-1801@status.alliancecan.ca
 CATEGORIES:UNPLANNED
 DESCRIPTION:Access to login nodes is disrupted. We are investigating.\n/ L
@@ -18433,5 +18432,32 @@ DESCRIPTION:Access to login nodes is disrupted. We are investigating.\n/ L
  ment ce qui se passe.\n\nhttps://status.alliancecan.ca/view_incident?incid
  ent=1801
 URL:https://status.alliancecan.ca/view_incident?incident=1801
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Arbutus] Persistent Instance reboots for updates
+DTSTART;TZID=America/Toronto:20261204T205400
+DTEND;TZID=America/Toronto:20261205T205400
+DTSTAMP:20261207T194629Z
+UID:drac-incident-1802@status.alliancecan.ca
+CATEGORIES:UNPLANNED
+DESCRIPTION:In order to provide necessary security patching\, some persist
+ ent flavor instances in new Arbutus will be rebooted.\nThis will occur bet
+ ween 7AM and 3PM Pacific.\n\nhttps://status.alliancecan.ca/view_incident?i
+ ncident=1802
+URL:https://status.alliancecan.ca/view_incident?incident=1802
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Arbutus] Arbutus Power Maintenance
+DTSTART;TZID=America/Vancouver:20261207T070000
+DTEND;TZID=America/Vancouver:20261207T080000
+DTSTAMP:20261207T194629Z
+UID:drac-incident-1803@status.alliancecan.ca
+CATEGORIES:SCHEDULED
+DESCRIPTION:UVic Data Centre Services will be performing power maintenance
+  on the facility that hosts the Arbutus Cloud on Monday December 7th and T
+ uesday December 8th from 7AM -  5PM Pacific. There is no impact expected 
+ during this maintenance window.\n\nhttps://status.alliancecan.ca/view_inci
+ dent?incident=1803
+URL:https://status.alliancecan.ca/view_incident?incident=1803
 END:VEVENT
 END:VCALENDAR
