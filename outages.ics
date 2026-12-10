@@ -18357,8 +18357,8 @@ BEGIN:VEVENT
 SUMMARY:[Arbutus] (unresolved) Volume Slowness Solution - OS and Database 
  Volume Type
 DTSTART;TZID=America/Toronto:20261125T230800
-DTEND;TZID=America/Toronto:20261210T205039
-DTSTAMP:20261210T015040Z
+DTEND;TZID=America/Toronto:20261210T214716
+DTSTAMP:20261210T024717Z
 UID:drac-incident-1793@status.alliancecan.ca
 CATEGORIES:UNPLANNED
 DESCRIPTION:Unresolved: This is an ongoing issue without a definitive end 
