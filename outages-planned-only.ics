@@ -5215,7 +5215,7 @@ BEGIN:VEVENT
 SUMMARY:[Arbutus] Arbutus Power Maintenance
 DTSTART;TZID=America/Vancouver:20261201T070000
 DTEND;TZID=America/Vancouver:20261201T170000
-DTSTAMP:20261202T194500Z
+DTSTAMP:20261210T194359Z
 UID:drac-incident-1796@status.alliancecan.ca
 CATEGORIES:SCHEDULED
 DESCRIPTION:UVic Data Centre Services will be performing power maintenance
@@ -5226,9 +5226,22 @@ URL:https://status.alliancecan.ca/view_incident?incident=1796
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Arbutus] Arbutus Power Maintenance
+DTSTART;TZID=America/Vancouver:20261203T070000
+DTEND;TZID=America/Vancouver:20261203T170000
+DTSTAMP:20261210T194359Z
+UID:drac-incident-1798@status.alliancecan.ca
+CATEGORIES:SCHEDULED
+DESCRIPTION:UVic Data Centre Services will be performing power maintenance
+  on the facility that hosts the Arbutus Cloud on Thursday December 3rd fro
+ m 7AM -  5PM Pacific. There is no impact expected during this maintenance
+  window.\n\nhttps://status.alliancecan.ca/view_incident?incident=1798
+URL:https://status.alliancecan.ca/view_incident?incident=1798
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Arbutus] Arbutus Power Maintenance
 DTSTART;TZID=America/Vancouver:20261207T070000
 DTEND;TZID=America/Vancouver:20261207T080000
-DTSTAMP:20261207T194629Z
+DTSTAMP:20261210T194359Z
 UID:drac-incident-1803@status.alliancecan.ca
 CATEGORIES:SCHEDULED
 DESCRIPTION:UVic Data Centre Services will be performing power maintenance
@@ -5237,5 +5250,23 @@ DESCRIPTION:UVic Data Centre Services will be performing power maintenance
  during this maintenance window.\n\nhttps://status.alliancecan.ca/view_inci
  dent?incident=1803
 URL:https://status.alliancecan.ca/view_incident?incident=1803
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Trillium] Partial Shutdown for Cooling Maintenance
+DTSTART;TZID=America/Toronto:20261214T090000
+DTEND;TZID=America/Toronto:20261214T100000
+DTSTAMP:20261210T194359Z
+UID:drac-incident-1805@status.alliancecan.ca
+CATEGORIES:SCHEDULED
+DESCRIPTION:Urgent maintenance work is needed on the cooling system of the
+  SciNet data centre. The work is scheduled for Monday\, December 14\, 2026
+  starting at 9:00 am Eastern Time. It will involve downtime of roughly hal
+ f of the Trillium CPU compute nodes  Not affected are the login nodes\, T
+ rillium OnDemand \, the Trillium GPU nodes\, the datamovers and robot node
+ s\, Globus\, and HPSS. Systems are expected to return to full service late
+  afternoon on the same day. Check https://docs.scinet.utoronto.ca for upda
+ tes during the maintenance.\n\nhttps://status.alliancecan.ca/view_incident
+ ?incident=1805
+URL:https://status.alliancecan.ca/view_incident?incident=1805
 END:VEVENT
 END:VCALENDAR
