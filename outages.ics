@@ -18357,8 +18357,8 @@ BEGIN:VEVENT
 SUMMARY:[Arbutus] (unresolved) Volume Slowness Solution - OS and Database 
  Volume Type
 DTSTART;TZID=America/Toronto:20261125T230800
-DTEND;TZID=America/Toronto:20261211T154358
-DTSTAMP:20261210T204359Z
+DTEND;TZID=America/Toronto:20261211T164400
+DTSTAMP:20261210T214401Z
 UID:drac-incident-1793@status.alliancecan.ca
 CATEGORIES:UNPLANNED
 DESCRIPTION:Unresolved: This is an ongoing issue without a definitive end 
@@ -18490,7 +18490,7 @@ BEGIN:VEVENT
 SUMMARY:[Trillium] Partial Shutdown for Cooling Maintenance
 DTSTART;TZID=America/Toronto:20261214T090000
 DTEND;TZID=America/Toronto:20261214T100000
-DTSTAMP:20261210T204359Z
+DTSTAMP:20261210T214401Z
 UID:drac-incident-1805@status.alliancecan.ca
 CATEGORIES:SCHEDULED
 DESCRIPTION:Urgent maintenance work is needed on the cooling system of the
