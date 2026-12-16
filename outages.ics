@@ -18357,8 +18357,8 @@ BEGIN:VEVENT
 SUMMARY:[Arbutus] (unresolved) Volume Slowness Solution - OS and Database 
  Volume Type
 DTSTART;TZID=America/Toronto:20261125T230800
-DTEND;TZID=America/Toronto:20261217T124349
-DTSTAMP:20261216T174351Z
+DTEND;TZID=America/Toronto:20261217T134359
+DTSTAMP:20261216T184404Z
 UID:drac-incident-1793@status.alliancecan.ca
 CATEGORIES:UNPLANNED
 DESCRIPTION:Unresolved: This is an ongoing issue without a definitive end 
@@ -18490,7 +18490,7 @@ BEGIN:VEVENT
 SUMMARY:[Trillium] Partial Shutdown for Cooling Maintenance
 DTSTART;TZID=America/Toronto:20261214T090000
 DTEND;TZID=America/Toronto:20261214T100000
-DTSTAMP:20261216T174351Z
+DTSTAMP:20261216T184404Z
 UID:drac-incident-1805@status.alliancecan.ca
 CATEGORIES:SCHEDULED
 DESCRIPTION:Urgent maintenance work is needed on the cooling system of the
@@ -18508,8 +18508,8 @@ BEGIN:VEVENT
 SUMMARY:[Rorqual] (unresolved) 2026-12-16 - Replacing hard drives for /pro
  ject - Remplacement de disques durs pour /project
 DTSTART;TZID=America/Toronto:20261215T163200
-DTEND;TZID=America/Toronto:20261217T124349
-DTSTAMP:20261216T174351Z
+DTEND;TZID=America/Toronto:20261217T134359
+DTSTAMP:20261216T184404Z
 UID:drac-incident-1806@status.alliancecan.ca
 CATEGORIES:UNPLANNED
 DESCRIPTION:Unresolved: This is an ongoing issue without a definitive end 
@@ -18539,5 +18539,75 @@ DESCRIPTION:Unresolved: This is an ongoing issue without a definitive end
  ropriée. Nous sommes désolés pour les impacts sur vos activités de rec
  herche.\n\nhttps://status.alliancecan.ca/view_incident?incident=1806
 URL:https://status.alliancecan.ca/view_incident?incident=1806
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Arbutus] Power Maintenance
+DTSTART;TZID=America/Vancouver:20261216T140000
+DTEND;TZID=America/Vancouver:20261216T170000
+DTSTAMP:20261216T184404Z
+UID:drac-incident-1809@status.alliancecan.ca
+CATEGORIES:SCHEDULED
+DESCRIPTION:UVic Data Centre Services is performing power maintenance on t
+ he facility that hosts the Arbutus Cloud on Wednesday December 16 from 2PM
+  - 5PM Pacific. There is no impact expected during this maintenance window
+ .\n\nhttps://status.alliancecan.ca/view_incident?incident=1809
+URL:https://status.alliancecan.ca/view_incident?incident=1809
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Arbutus] Problem with Cloud dashboard and API interfaces - Probl
+ ème avec le tableau de bord du nuage et les interfaces API
+DTSTART;TZID=America/Toronto:20261216T163600
+DTEND;TZID=America/Toronto:20261216T165600
+DTSTAMP:20261216T184404Z
+UID:drac-incident-1808@status.alliancecan.ca
+CATEGORIES:UNPLANNED
+DESCRIPTION:Updates are being applied to the Arbutus cloud which may cause
+  brief interruptions in access to the dashboard/API\n\nhttps://status.alli
+ ancecan.ca/view_incident?incident=1808
+URL:https://status.alliancecan.ca/view_incident?incident=1808
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Narval] (unresolved) Problem with login nodes - Problème avec le
+ s noeuds de connexion
+DTSTART;TZID=America/Toronto:20261216T182900
+DTEND;TZID=America/Toronto:20261217T134359
+DTSTAMP:20261216T184404Z
+UID:drac-incident-1810@status.alliancecan.ca
+CATEGORIES:UNPLANNED
+DESCRIPTION:Unresolved: This is an ongoing issue without a definitive end 
+ date.\n\nAccess to login nodes is disrupted. We are investigating.\n/ L'ac
+ cès aux noeuds de connexion est interrompu. Nous investiguons actuellemen
+ t ce qui se passe.\n\nhttps://status.alliancecan.ca/view_incident?incident
+ =1810
+URL:https://status.alliancecan.ca/view_incident?incident=1810
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Rorqual] Problem with login nodes - Problème avec les noeuds de 
+ connexion
+DTSTART;TZID=America/Toronto:20261216T182900
+DTEND;TZID=America/Toronto:20261217T182900
+DTSTAMP:20261216T184404Z
+UID:drac-incident-1811@status.alliancecan.ca
+CATEGORIES:UNPLANNED
+DESCRIPTION:Access to login nodes is disrupted. We are investigating.\n/ L
+ 'accès aux noeuds de connexion est interrompu. Nous investiguons actuelle
+ ment ce qui se passe.\n\nhttps://status.alliancecan.ca/view_incident?incid
+ ent=1811
+URL:https://status.alliancecan.ca/view_incident?incident=1811
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Fir] (unresolved) Problem with login nodes - Problème avec les n
+ oeuds de connexion
+DTSTART;TZID=America/Toronto:20261216T184100
+DTEND;TZID=America/Toronto:20261217T134359
+DTSTAMP:20261216T184404Z
+UID:drac-incident-1812@status.alliancecan.ca
+CATEGORIES:UNPLANNED
+DESCRIPTION:Unresolved: This is an ongoing issue without a definitive end 
+ date.\n\nAccess to login nodes is disrupted. We are investigating.\n/ L'ac
+ cès aux noeuds de connexion est interrompu. Nous investiguons actuellemen
+ t ce qui se passe.\n\nhttps://status.alliancecan.ca/view_incident?incident
+ =1812
+URL:https://status.alliancecan.ca/view_incident?incident=1812
 END:VEVENT
 END:VCALENDAR
