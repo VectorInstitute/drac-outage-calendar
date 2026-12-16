@@ -261,4 +261,18 @@ DESCRIPTION:On Tuesday \, September 8\, from 09:00 to 15:00 EDT (13:00-19:
  odes.\n\nhttps://status.alliancecan.ca/view_incident?incident=1706
 URL:https://status.alliancecan.ca/view_incident?incident=1706
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Killarney] Problem with login nodes - Problème avec les noeuds d
+ e connexion
+DTSTART;TZID=America/Toronto:20261216T202800
+DTEND;TZID=America/Toronto:20261216T203100
+DTSTAMP:20261216T204348Z
+UID:drac-incident-1816@status.alliancecan.ca
+CATEGORIES:UNPLANNED
+DESCRIPTION:Access to login nodes is disrupted. We are investigating.\n/ L
+ 'accès aux noeuds de connexion est interrompu. Nous investiguons actuelle
+ ment ce qui se passe.\n\nhttps://status.alliancecan.ca/view_incident?incid
+ ent=1816
+URL:https://status.alliancecan.ca/view_incident?incident=1816
+END:VEVENT
 END:VCALENDAR
