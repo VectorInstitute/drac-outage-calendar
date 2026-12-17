@@ -5255,7 +5255,7 @@ BEGIN:VEVENT
 SUMMARY:[Trillium] Partial Shutdown for Cooling Maintenance
 DTSTART;TZID=America/Toronto:20261214T090000
 DTEND;TZID=America/Toronto:20261214T100000
-DTSTAMP:20261217T204406Z
+DTSTAMP:20261217T214353Z
 UID:drac-incident-1805@status.alliancecan.ca
 CATEGORIES:SCHEDULED
 DESCRIPTION:Urgent maintenance work is needed on the cooling system of the
@@ -5268,5 +5268,74 @@ DESCRIPTION:Urgent maintenance work is needed on the cooling system of the
  tes during the maintenance.\n\nhttps://status.alliancecan.ca/view_incident
  ?incident=1805
 URL:https://status.alliancecan.ca/view_incident?incident=1805
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Narval] 2026-12-23 - 2027-01-05: External network shutdown - Arr
+ êt du réseau externe
+DTSTART;TZID=America/Toronto:20261223T000000
+DTEND;TZID=America/Toronto:20261224T000000
+DTSTAMP:20261217T214353Z
+UID:drac-incident-1818@status.alliancecan.ca
+CATEGORIES:SCHEDULED
+DESCRIPTION:For security reasons\, from December 23 2026 to January 5 2027
+ \, network access to Narval will be blocked. It will not be possible to lo
+ gin or transfer data.\nPour des raisons de sécurité\, pendant la périod
+ e du 23 décembre 2026 au 5 janvier 2027\, l'accès réseau à Narval sera
+  bloqué. Il ne sera pas possible de se connecter\, ni de transférer des 
+ fichiers.\n\nhttps://status.alliancecan.ca/view_incident?incident=1818
+URL:https://status.alliancecan.ca/view_incident?incident=1818
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Rorqual] 2026-12-23 - 2027-01-05: External network shutdown - Arr
+ êt du réseau externe
+DTSTART;TZID=America/Toronto:20261223T000000
+DTEND;TZID=America/Toronto:20261224T000000
+DTSTAMP:20261217T214353Z
+UID:drac-incident-1819@status.alliancecan.ca
+CATEGORIES:SCHEDULED
+DESCRIPTION:For security reasons\, from December 23 2026 to January 5 2027
+ \, network access to Rorqual will be blocked. It will not be possible to l
+ ogin or transfer data.\nPour des raisons de sécurité\, pendant la pério
+ de du 23 décembre 2026 au 5 janvier 2027\, l'accès réseau à Rorqual se
+ ra bloqué. Il ne sera pas possible de se connecter\, ni de transférer de
+ s fichiers.\n\nhttps://status.alliancecan.ca/view_incident?incident=1819
+URL:https://status.alliancecan.ca/view_incident?incident=1819
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Juno] 2026-12-23 - 2027-01-05: External network shutdown - Arrêt
+  du réseau externe
+DTSTART;TZID=America/Toronto:20261223T000000
+DTEND;TZID=America/Toronto:20261224T000000
+DTSTAMP:20261217T214353Z
+UID:drac-incident-1820@status.alliancecan.ca
+CATEGORIES:SCHEDULED
+DESCRIPTION:For security reasons\, from December 23 2026 to January 5 2027
+ \, network access to Juno will be blocked. It will not be possible to conn
+ ect to the dashboard\, the API\, the virtual machines\, or any services ru
+ nning on Juno.\nPour des raisons de sécurité\, pendant la période du 23
+  décembre 2026 au 5 janvier 2027\, l'accès réseau à Juno sera bloqué.
+  Il ne sera pas possible de se connecter au tableau de bord\, à l'API\, a
+ ux machines virtuelles\, ou à tout autre service de Juno.\n\nhttps://stat
+ us.alliancecan.ca/view_incident?incident=1820
+URL:https://status.alliancecan.ca/view_incident?incident=1820
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Nuage Béluga - Béluga Cloud] 2026-12-23 - 2027-01-05: External 
+ network shutdown - Arrêt du réseau externe
+DTSTART;TZID=America/Toronto:20261223T000000
+DTEND;TZID=America/Toronto:20261224T000000
+DTSTAMP:20261217T214353Z
+UID:drac-incident-1821@status.alliancecan.ca
+CATEGORIES:SCHEDULED
+DESCRIPTION:For security reasons\, from December 23 2026 to January 5 2027
+ \, network access to Béluga cloud will be blocked. It will not be possibl
+ e to connect to the dashboard\, the API\, the virtual machines\, or any se
+ rvices running on Béluga cloud.\nPour des raisons de sécurité\, pendant
+  la période du 23 décembre 2026 au 5 janvier 2027\, l'accès réseau au 
+ nuage Béluga sera bloqué. Il ne sera pas possible de se connecter au tab
+ leau de bord\, à l'API\, aux machines virtuelles\, ou à tout autre servi
+ ce du nuage Béluga.\n\nhttps://status.alliancecan.ca/view_incident?incide
+ nt=1821
+URL:https://status.alliancecan.ca/view_incident?incident=1821
 END:VEVENT
 END:VCALENDAR
