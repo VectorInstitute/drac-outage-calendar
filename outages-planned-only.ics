@@ -5255,7 +5255,7 @@ BEGIN:VEVENT
 SUMMARY:[Trillium] Partial Shutdown for Cooling Maintenance
 DTSTART;TZID=America/Toronto:20261214T090000
 DTEND;TZID=America/Toronto:20261214T100000
-DTSTAMP:20261218T174409Z
+DTSTAMP:20261218T184346Z
 UID:drac-incident-1805@status.alliancecan.ca
 CATEGORIES:SCHEDULED
 DESCRIPTION:Urgent maintenance work is needed on the cooling system of the
@@ -5274,7 +5274,7 @@ SUMMARY:[Narval] 2026-12-23 - 2027-01-05: External network shutdown - Arr
  êt du réseau externe
 DTSTART;TZID=America/Toronto:20261223T000000
 DTEND;TZID=America/Toronto:20261224T000000
-DTSTAMP:20261218T174409Z
+DTSTAMP:20261218T184346Z
 UID:drac-incident-1818@status.alliancecan.ca
 CATEGORIES:SCHEDULED
 DESCRIPTION:For security reasons\, from December 23 2026 to January 5 2027
@@ -5290,7 +5290,7 @@ SUMMARY:[Rorqual] 2026-12-23 - 2027-01-05: External network shutdown - Arr
  êt du réseau externe
 DTSTART;TZID=America/Toronto:20261223T000000
 DTEND;TZID=America/Toronto:20261224T000000
-DTSTAMP:20261218T174409Z
+DTSTAMP:20261218T184346Z
 UID:drac-incident-1819@status.alliancecan.ca
 CATEGORIES:SCHEDULED
 DESCRIPTION:For security reasons\, from December 23 2026 to January 5 2027
@@ -5306,7 +5306,7 @@ SUMMARY:[Juno] 2026-12-23 - 2027-01-05: External network shutdown - Arrêt
   du réseau externe
 DTSTART;TZID=America/Toronto:20261223T000000
 DTEND;TZID=America/Toronto:20261224T000000
-DTSTAMP:20261218T174409Z
+DTSTAMP:20261218T184346Z
 UID:drac-incident-1820@status.alliancecan.ca
 CATEGORIES:SCHEDULED
 DESCRIPTION:For security reasons\, from December 23 2026 to January 5 2027
@@ -5324,7 +5324,7 @@ SUMMARY:[Nuage Béluga - Béluga Cloud] 2026-12-23 - 2027-01-05: External
  network shutdown - Arrêt du réseau externe
 DTSTART;TZID=America/Toronto:20261223T000000
 DTEND;TZID=America/Toronto:20261224T000000
-DTSTAMP:20261218T174409Z
+DTSTAMP:20261218T184346Z
 UID:drac-incident-1821@status.alliancecan.ca
 CATEGORIES:SCHEDULED
 DESCRIPTION:For security reasons\, from December 23 2026 to January 5 2027
@@ -5339,11 +5339,40 @@ DESCRIPTION:For security reasons\, from December 23 2026 to January 5 2027
 URL:https://status.alliancecan.ca/view_incident?incident=1821
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[Nibi AIaaS: Brine] Holiday Security Shutdown
+DTSTART;TZID=America/Toronto:20261223T000000
+DTEND;TZID=America/Toronto:20261224T000000
+DTSTAMP:20261218T184346Z
+UID:drac-incident-1826@status.alliancecan.ca
+CATEGORIES:SCHEDULED
+DESCRIPTION:For security reasons\, from December 23 2026 to January 5 2027
+ \, access to Brine will be restricted.\nPlease see the Nibi status page fo
+ r full updates.\n\nhttps://status.alliancecan.ca/view_incident?incident=18
+ 26
+URL:https://status.alliancecan.ca/view_incident?incident=1826
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Nibi] Holiday Security Shutdown
+DTSTART;TZID=America/Toronto:20261223T000000
+DTEND;TZID=America/Toronto:20261224T000000
+DTSTAMP:20261218T184346Z
+UID:drac-incident-1825@status.alliancecan.ca
+CATEGORIES:SCHEDULED
+DESCRIPTION:For security reasons\, from December 23 2026 to January 5 2027
+ \, access to Nibi and its associated cloud will be restricted.\nNote that 
+ access to the Nibi Cloud API and Dashboard will be temporarily blocked. Ru
+ nning virtual machines will remain accessible and operational throughout t
+ his period.\nThis notice will be updated if additional access restrictions
+  become necessary over the holiday break.\n\nhttps://status.alliancecan.ca
+ /view_incident?incident=1825
+URL:https://status.alliancecan.ca/view_incident?incident=1825
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[tamIA] 2026-12-23 - 2027-01-06: External network shutdown - Arrê
  t du réseau externe
 DTSTART;TZID=America/Toronto:20261223T000000
 DTEND;TZID=America/Toronto:20261224T000000
-DTSTAMP:20261218T174409Z
+DTSTAMP:20261218T184346Z
 UID:drac-incident-1822@status.alliancecan.ca
 CATEGORIES:SCHEDULED
 DESCRIPTION:For security reasons\, from December 23 2026 to January 6 2027
@@ -5355,19 +5384,26 @@ DESCRIPTION:For security reasons\, from December 23 2026 to January 6 2027
 URL:https://status.alliancecan.ca/view_incident?incident=1822
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[Vulcan] External network shutdown - Arrêt du réseau externe
+SUMMARY:[Vulcan] 2026-12-23 - 2027-01-05: External network shutdown - Arr
+ êt du réseau externe
 DTSTART;TZID=America/Edmonton:20261223T000000
 DTEND;TZID=America/Edmonton:20261224T000000
-DTSTAMP:20261218T174409Z
+DTSTAMP:20261218T184346Z
 UID:drac-incident-1824@status.alliancecan.ca
 CATEGORIES:SCHEDULED
 DESCRIPTION:For security reasons\, from December 23 2026 to January 5 2027
  \, network access to Vulcan will be restricted to Amii-affiliated institut
  e networks\, which includes the University of Alberta\, SFU\, UBC\, Carlet
- on and University of Regina.. It will not be possible to login from outsid
- e of these networks. Globus will be available to transfer data from anywhe
- re. Aleph will also be available.\n\nhttps://status.alliancecan.ca/view_in
- cident?incident=1824
+ on and University of Regina. It will not be possible to login from outside
+  of these networks. Globus will be available to transfer data from anywher
+ e. Aleph will also be available.\nPour des raisons de sécurité\, du 23 d
+ écembre 2026 au 5 janvier 2027 inclusivement les accès à Vulcan seront 
+ restreints aux seuls instituts affiliés à Amii\, soit l’Université de
+  l’Alberta\, SFU\, UBC\, Carleton et l’Université de Regina. Il ne se
+ ra pas possible de se connecter à Vulcan de l’extérieur de leurs rése
+ aux. Globus restera capable de faire des transferts de n’importe-où. Al
+ eph restera disponible.\n\nhttps://status.alliancecan.ca/view_incident?inc
+ ident=1824
 URL:https://status.alliancecan.ca/view_incident?incident=1824
 END:VEVENT
 END:VCALENDAR
