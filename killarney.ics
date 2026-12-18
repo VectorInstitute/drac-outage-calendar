@@ -275,4 +275,21 @@ DESCRIPTION:Access to login nodes is disrupted. We are investigating.\n/ L
  ent=1816
 URL:https://status.alliancecan.ca/view_incident?incident=1816
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Killarney] 2026-12-23 - 2027-01-05: External network shutdown - A
+ rrêt du réseau externe
+DTSTART;TZID=America/Toronto:20261223T000000
+DTEND;TZID=America/Toronto:20261224T000000
+DTSTAMP:20261218T194354Z
+UID:drac-incident-1828@status.alliancecan.ca
+CATEGORIES:SCHEDULED
+DESCRIPTION:For security reasons\, from December 23 2026 to January 5 2027
+ \, network access to Killarney will be blocked. It will not be possible to
+  login or transfer data.\nPour des raisons de sécurité\, pendant la pér
+ iode du 23 décembre 2026 au 5 janvier 2027\, l'accès réseau à Killarne
+ y sera bloqué. Il ne sera pas possible de se connecter\, ni de transfére
+ r des fichiers.\n\nhttps://status.alliancecan.ca/view_incident?incident=18
+ 28
+URL:https://status.alliancecan.ca/view_incident?incident=1828
+END:VEVENT
 END:VCALENDAR

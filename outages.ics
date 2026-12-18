@@ -18357,8 +18357,8 @@ BEGIN:VEVENT
 SUMMARY:[Arbutus] (unresolved) Volume Slowness Solution - OS and Database 
  Volume Type
 DTSTART;TZID=America/Toronto:20261125T230800
-DTEND;TZID=America/Toronto:20261219T134344
-DTSTAMP:20261218T184346Z
+DTEND;TZID=America/Toronto:20261219T144350
+DTSTAMP:20261218T194354Z
 UID:drac-incident-1793@status.alliancecan.ca
 CATEGORIES:UNPLANNED
 DESCRIPTION:Unresolved: This is an ongoing issue without a definitive end 
@@ -18490,7 +18490,7 @@ BEGIN:VEVENT
 SUMMARY:[Trillium] Partial Shutdown for Cooling Maintenance
 DTSTART;TZID=America/Toronto:20261214T090000
 DTEND;TZID=America/Toronto:20261214T100000
-DTSTAMP:20261218T184346Z
+DTSTAMP:20261218T194354Z
 UID:drac-incident-1805@status.alliancecan.ca
 CATEGORIES:SCHEDULED
 DESCRIPTION:Urgent maintenance work is needed on the cooling system of the
@@ -18641,8 +18641,8 @@ BEGIN:VEVENT
 SUMMARY:[Fir] (unresolved) Problem with login nodes(Robot specifically) - 
  Problème avec les noeuds de connexion
 DTSTART;TZID=America/Toronto:20261217T010500
-DTEND;TZID=America/Toronto:20261219T134344
-DTSTAMP:20261218T184346Z
+DTEND;TZID=America/Toronto:20261219T144350
+DTSTAMP:20261218T194354Z
 UID:drac-incident-1817@status.alliancecan.ca
 CATEGORIES:UNPLANNED
 DESCRIPTION:Unresolved: This is an ongoing issue without a definitive end 
@@ -18657,7 +18657,7 @@ SUMMARY:[Narval] 2026-12-23 - 2027-01-05: External network shutdown - Arr
  êt du réseau externe
 DTSTART;TZID=America/Toronto:20261223T000000
 DTEND;TZID=America/Toronto:20261224T000000
-DTSTAMP:20261218T184346Z
+DTSTAMP:20261218T194354Z
 UID:drac-incident-1818@status.alliancecan.ca
 CATEGORIES:SCHEDULED
 DESCRIPTION:For security reasons\, from December 23 2026 to January 5 2027
@@ -18673,7 +18673,7 @@ SUMMARY:[Rorqual] 2026-12-23 - 2027-01-05: External network shutdown - Arr
  êt du réseau externe
 DTSTART;TZID=America/Toronto:20261223T000000
 DTEND;TZID=America/Toronto:20261224T000000
-DTSTAMP:20261218T184346Z
+DTSTAMP:20261218T194354Z
 UID:drac-incident-1819@status.alliancecan.ca
 CATEGORIES:SCHEDULED
 DESCRIPTION:For security reasons\, from December 23 2026 to January 5 2027
@@ -18689,7 +18689,7 @@ SUMMARY:[Juno] 2026-12-23 - 2027-01-05: External network shutdown - Arrêt
   du réseau externe
 DTSTART;TZID=America/Toronto:20261223T000000
 DTEND;TZID=America/Toronto:20261224T000000
-DTSTAMP:20261218T184346Z
+DTSTAMP:20261218T194354Z
 UID:drac-incident-1820@status.alliancecan.ca
 CATEGORIES:SCHEDULED
 DESCRIPTION:For security reasons\, from December 23 2026 to January 5 2027
@@ -18707,7 +18707,7 @@ SUMMARY:[Nuage Béluga - Béluga Cloud] 2026-12-23 - 2027-01-05: External
  network shutdown - Arrêt du réseau externe
 DTSTART;TZID=America/Toronto:20261223T000000
 DTEND;TZID=America/Toronto:20261224T000000
-DTSTAMP:20261218T184346Z
+DTSTAMP:20261218T194354Z
 UID:drac-incident-1821@status.alliancecan.ca
 CATEGORIES:SCHEDULED
 DESCRIPTION:For security reasons\, from December 23 2026 to January 5 2027
@@ -18725,7 +18725,7 @@ BEGIN:VEVENT
 SUMMARY:[Nibi AIaaS: Brine] Holiday Security Shutdown
 DTSTART;TZID=America/Toronto:20261223T000000
 DTEND;TZID=America/Toronto:20261224T000000
-DTSTAMP:20261218T184346Z
+DTSTAMP:20261218T194354Z
 UID:drac-incident-1826@status.alliancecan.ca
 CATEGORIES:SCHEDULED
 DESCRIPTION:For security reasons\, from December 23 2026 to January 5 2027
@@ -18738,7 +18738,7 @@ BEGIN:VEVENT
 SUMMARY:[Nibi] Holiday Security Shutdown
 DTSTART;TZID=America/Toronto:20261223T000000
 DTEND;TZID=America/Toronto:20261224T000000
-DTSTAMP:20261218T184346Z
+DTSTAMP:20261218T194354Z
 UID:drac-incident-1825@status.alliancecan.ca
 CATEGORIES:SCHEDULED
 DESCRIPTION:For security reasons\, from December 23 2026 to January 5 2027
@@ -18755,7 +18755,7 @@ SUMMARY:[tamIA] 2026-12-23 - 2027-01-06: External network shutdown - Arrê
  t du réseau externe
 DTSTART;TZID=America/Toronto:20261223T000000
 DTEND;TZID=America/Toronto:20261224T000000
-DTSTAMP:20261218T184346Z
+DTSTAMP:20261218T194354Z
 UID:drac-incident-1822@status.alliancecan.ca
 CATEGORIES:SCHEDULED
 DESCRIPTION:For security reasons\, from December 23 2026 to January 6 2027
@@ -18767,11 +18767,28 @@ DESCRIPTION:For security reasons\, from December 23 2026 to January 6 2027
 URL:https://status.alliancecan.ca/view_incident?incident=1822
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[Killarney] 2026-12-23 - 2027-01-05: External network shutdown - A
+ rrêt du réseau externe
+DTSTART;TZID=America/Toronto:20261223T000000
+DTEND;TZID=America/Toronto:20261224T000000
+DTSTAMP:20261218T194354Z
+UID:drac-incident-1828@status.alliancecan.ca
+CATEGORIES:SCHEDULED
+DESCRIPTION:For security reasons\, from December 23 2026 to January 5 2027
+ \, network access to Killarney will be blocked. It will not be possible to
+  login or transfer data.\nPour des raisons de sécurité\, pendant la pér
+ iode du 23 décembre 2026 au 5 janvier 2027\, l'accès réseau à Killarne
+ y sera bloqué. Il ne sera pas possible de se connecter\, ni de transfére
+ r des fichiers.\n\nhttps://status.alliancecan.ca/view_incident?incident=18
+ 28
+URL:https://status.alliancecan.ca/view_incident?incident=1828
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[Vulcan] 2026-12-23 - 2027-01-05: External network shutdown - Arr
  êt du réseau externe
 DTSTART;TZID=America/Edmonton:20261223T000000
 DTEND;TZID=America/Edmonton:20261224T000000
-DTSTAMP:20261218T184346Z
+DTSTAMP:20261218T194354Z
 UID:drac-incident-1824@status.alliancecan.ca
 CATEGORIES:SCHEDULED
 DESCRIPTION:For security reasons\, from December 23 2026 to January 5 2027
