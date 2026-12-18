@@ -5255,7 +5255,7 @@ BEGIN:VEVENT
 SUMMARY:[Trillium] Partial Shutdown for Cooling Maintenance
 DTSTART;TZID=America/Toronto:20261214T090000
 DTEND;TZID=America/Toronto:20261214T100000
-DTSTAMP:20261218T044409Z
+DTSTAMP:20261218T054351Z
 UID:drac-incident-1805@status.alliancecan.ca
 CATEGORIES:SCHEDULED
 DESCRIPTION:Urgent maintenance work is needed on the cooling system of the
@@ -5274,7 +5274,7 @@ SUMMARY:[Narval] 2026-12-23 - 2027-01-05: External network shutdown - Arr
  êt du réseau externe
 DTSTART;TZID=America/Toronto:20261223T000000
 DTEND;TZID=America/Toronto:20261224T000000
-DTSTAMP:20261218T044409Z
+DTSTAMP:20261218T054351Z
 UID:drac-incident-1818@status.alliancecan.ca
 CATEGORIES:SCHEDULED
 DESCRIPTION:For security reasons\, from December 23 2026 to January 5 2027
@@ -5290,7 +5290,7 @@ SUMMARY:[Rorqual] 2026-12-23 - 2027-01-05: External network shutdown - Arr
  êt du réseau externe
 DTSTART;TZID=America/Toronto:20261223T000000
 DTEND;TZID=America/Toronto:20261224T000000
-DTSTAMP:20261218T044409Z
+DTSTAMP:20261218T054351Z
 UID:drac-incident-1819@status.alliancecan.ca
 CATEGORIES:SCHEDULED
 DESCRIPTION:For security reasons\, from December 23 2026 to January 5 2027
@@ -5306,7 +5306,7 @@ SUMMARY:[Juno] 2026-12-23 - 2027-01-05: External network shutdown - Arrêt
   du réseau externe
 DTSTART;TZID=America/Toronto:20261223T000000
 DTEND;TZID=America/Toronto:20261224T000000
-DTSTAMP:20261218T044409Z
+DTSTAMP:20261218T054351Z
 UID:drac-incident-1820@status.alliancecan.ca
 CATEGORIES:SCHEDULED
 DESCRIPTION:For security reasons\, from December 23 2026 to January 5 2027
@@ -5324,7 +5324,7 @@ SUMMARY:[Nuage Béluga - Béluga Cloud] 2026-12-23 - 2027-01-05: External
  network shutdown - Arrêt du réseau externe
 DTSTART;TZID=America/Toronto:20261223T000000
 DTEND;TZID=America/Toronto:20261224T000000
-DTSTAMP:20261218T044409Z
+DTSTAMP:20261218T054351Z
 UID:drac-incident-1821@status.alliancecan.ca
 CATEGORIES:SCHEDULED
 DESCRIPTION:For security reasons\, from December 23 2026 to January 5 2027
