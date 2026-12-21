@@ -18357,8 +18357,8 @@ BEGIN:VEVENT
 SUMMARY:[Arbutus] (unresolved) Volume Slowness Solution - OS and Database 
  Volume Type
 DTSTART;TZID=America/Toronto:20261125T230800
-DTEND;TZID=America/Toronto:20261222T094355
-DTSTAMP:20261221T144358Z
+DTEND;TZID=America/Toronto:20261222T104359
+DTSTAMP:20261221T154402Z
 UID:drac-incident-1793@status.alliancecan.ca
 CATEGORIES:UNPLANNED
 DESCRIPTION:Unresolved: This is an ongoing issue without a definitive end 
@@ -18490,7 +18490,7 @@ BEGIN:VEVENT
 SUMMARY:[Trillium] Partial Shutdown for Cooling Maintenance
 DTSTART;TZID=America/Toronto:20261214T090000
 DTEND;TZID=America/Toronto:20261214T100000
-DTSTAMP:20261221T144358Z
+DTSTAMP:20261221T154402Z
 UID:drac-incident-1805@status.alliancecan.ca
 CATEGORIES:SCHEDULED
 DESCRIPTION:Urgent maintenance work is needed on the cooling system of the
@@ -18652,11 +18652,47 @@ DESCRIPTION:Access to robot login node is disrupted. This will be remediat
 URL:https://status.alliancecan.ca/view_incident?incident=1817
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[Rorqual] (unresolved) 2026-12-22 - Replacing hard drives for /pro
+ ject - Remplacement de disques durs pour /project
+DTSTART;TZID=America/Toronto:20261221T145300
+DTEND;TZID=America/Toronto:20261222T104359
+DTSTAMP:20261221T154402Z
+UID:drac-incident-1829@status.alliancecan.ca
+CATEGORIES:UNPLANNED
+DESCRIPTION:Unresolved: This is an ongoing issue without a definitive end 
+ date.\n\nReplacing a hard-drive is usually transparent to users\, but the 
+ storage system has been very sensitive to such operation. To prevent any a
+ dditional problem\, we have to pause read and write operations for a certa
+ in time period (in the order of 30-45 minutes if no issue).\nActive jobs a
+ ccessing /project will hang until read and write operations are resumed . 
+ The jobs will continue as usual after that\, but their time limit will not
+  be increased.\nThe access from login nodes and via Globus is also affecte
+ d.\nNew sessions on JupyterHub will fail because all nodes are temporarily
+  not starting new jobs.\nReplacing the hard drives is relatively urgent an
+ d we cannot wait for a proper maintenance period. We apologize for the imp
+ acts on your research activities.\n======\nLe remplacement d'un disque dur
+  est généralement transparent pour les usagers\, mais le système de sto
+ ckage s'est montré très sensible à ce type d'opération. Afin d'éviter
+  tout problème supplémentaire\, nous devons mettre sur pause les opérat
+ ions de lecture et d'écriture pendant une certaine période (de l'ordre d
+ e 30 à 45 minutes si tout va bien).\nLes tâches en cours accédant à /p
+ roject subiront la pause jusqu'à la reprise des opérations de lecture et
+  d'écriture . Elles reprendront ensuite leur cours normal\, mais leur dur
+ ée limite ne sera pas prolongée.\nL'accès à partir des nœuds de conne
+ xion et via Globus sera aussi affecté.\nLes nouvelles sessions sur Jupyte
+ rHub vont échouer\, car tous les nœuds ne démarrent temporairement aucu
+ ne tâche.\nLe remplacement de ces disques durs est relativement urgent et
+  nous ne pouvons pas attendre une période de maintenance plus appropriée
+ . Nous sommes désolés pour les impacts sur vos activités de recherche.
+ \n\nhttps://status.alliancecan.ca/view_incident?incident=1829
+URL:https://status.alliancecan.ca/view_incident?incident=1829
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[Narval] 2026-12-23 - 2027-01-05: External network shutdown - Arr
  êt du réseau externe
 DTSTART;TZID=America/Toronto:20261223T000000
 DTEND;TZID=America/Toronto:20261224T000000
-DTSTAMP:20261221T144358Z
+DTSTAMP:20261221T154402Z
 UID:drac-incident-1818@status.alliancecan.ca
 CATEGORIES:SCHEDULED
 DESCRIPTION:For security reasons\, from December 23 2026 to January 5 2027
@@ -18672,7 +18708,7 @@ SUMMARY:[Rorqual] 2026-12-23 - 2027-01-05: External network shutdown - Arr
  êt du réseau externe
 DTSTART;TZID=America/Toronto:20261223T000000
 DTEND;TZID=America/Toronto:20261224T000000
-DTSTAMP:20261221T144358Z
+DTSTAMP:20261221T154402Z
 UID:drac-incident-1819@status.alliancecan.ca
 CATEGORIES:SCHEDULED
 DESCRIPTION:For security reasons\, from December 23 2026 to January 5 2027
@@ -18688,7 +18724,7 @@ SUMMARY:[Juno] 2026-12-23 - 2027-01-05: External network shutdown - Arrêt
   du réseau externe
 DTSTART;TZID=America/Toronto:20261223T000000
 DTEND;TZID=America/Toronto:20261224T000000
-DTSTAMP:20261221T144358Z
+DTSTAMP:20261221T154402Z
 UID:drac-incident-1820@status.alliancecan.ca
 CATEGORIES:SCHEDULED
 DESCRIPTION:For security reasons\, from December 23 2026 to January 5 2027
@@ -18706,7 +18742,7 @@ SUMMARY:[Nuage Béluga - Béluga Cloud] 2026-12-23 - 2027-01-05: External
  network shutdown - Arrêt du réseau externe
 DTSTART;TZID=America/Toronto:20261223T000000
 DTEND;TZID=America/Toronto:20261224T000000
-DTSTAMP:20261221T144358Z
+DTSTAMP:20261221T154402Z
 UID:drac-incident-1821@status.alliancecan.ca
 CATEGORIES:SCHEDULED
 DESCRIPTION:For security reasons\, from December 23 2026 to January 5 2027
@@ -18724,7 +18760,7 @@ BEGIN:VEVENT
 SUMMARY:[Nibi AIaaS: Brine] Holiday Security Shutdown
 DTSTART;TZID=America/Toronto:20261223T000000
 DTEND;TZID=America/Toronto:20261224T000000
-DTSTAMP:20261221T144358Z
+DTSTAMP:20261221T154402Z
 UID:drac-incident-1826@status.alliancecan.ca
 CATEGORIES:SCHEDULED
 DESCRIPTION:For security reasons\, from December 23 2026 to January 5 2027
@@ -18737,7 +18773,7 @@ BEGIN:VEVENT
 SUMMARY:[Nibi] Holiday Security Shutdown
 DTSTART;TZID=America/Toronto:20261223T000000
 DTEND;TZID=America/Toronto:20261224T000000
-DTSTAMP:20261221T144358Z
+DTSTAMP:20261221T154402Z
 UID:drac-incident-1825@status.alliancecan.ca
 CATEGORIES:SCHEDULED
 DESCRIPTION:For security reasons\, from December 23 2026 to January 5 2027
@@ -18754,7 +18790,7 @@ SUMMARY:[tamIA] 2026-12-23 - 2027-01-06: External network shutdown - Arrê
  t du réseau externe
 DTSTART;TZID=America/Toronto:20261223T000000
 DTEND;TZID=America/Toronto:20261224T000000
-DTSTAMP:20261221T144358Z
+DTSTAMP:20261221T154402Z
 UID:drac-incident-1822@status.alliancecan.ca
 CATEGORIES:SCHEDULED
 DESCRIPTION:For security reasons\, from December 23 2026 to January 6 2027
@@ -18770,7 +18806,7 @@ SUMMARY:[Killarney] 2026-12-23 - 2027-01-05: External network shutdown - A
  rrêt du réseau externe
 DTSTART;TZID=America/Toronto:20261223T000000
 DTEND;TZID=America/Toronto:20261224T000000
-DTSTAMP:20261221T144358Z
+DTSTAMP:20261221T154402Z
 UID:drac-incident-1828@status.alliancecan.ca
 CATEGORIES:SCHEDULED
 DESCRIPTION:For security reasons\, from December 23 2026 to January 5 2027
@@ -18787,7 +18823,7 @@ SUMMARY:[Vulcan] 2026-12-23 - 2027-01-05: External network shutdown - Arr
  êt du réseau externe
 DTSTART;TZID=America/Edmonton:20261223T000000
 DTEND;TZID=America/Edmonton:20261224T000000
-DTSTAMP:20261221T144358Z
+DTSTAMP:20261221T154402Z
 UID:drac-incident-1824@status.alliancecan.ca
 CATEGORIES:SCHEDULED
 DESCRIPTION:For security reasons\, from December 23 2026 to January 5 2027
@@ -18809,7 +18845,7 @@ BEGIN:VEVENT
 SUMMARY:[Fir] 2026-12-23 - 2027-01-05: Holiday shutdown
 DTSTART;TZID=America/Vancouver:20261223T000000
 DTEND;TZID=America/Vancouver:20261224T000000
-DTSTAMP:20261221T144358Z
+DTSTAMP:20261221T154402Z
 UID:drac-incident-1827@status.alliancecan.ca
 CATEGORIES:SCHEDULED
 DESCRIPTION:For security reasons\, from December 23 2026 to January 5 2027
@@ -18818,5 +18854,26 @@ DESCRIPTION:For security reasons\, from December 23 2026 to January 5 2027
  cess restrictions become necessary over the holiday break.\n\nhttps://stat
  us.alliancecan.ca/view_incident?incident=1827
 URL:https://status.alliancecan.ca/view_incident?incident=1827
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Cedar Cloud] 2026-12-23 - 2027-01-05: Cloud Dashboard and API Res
+ trictions - Restrictions d'accès au tableau de bort et à l'API
+DTSTART;TZID=America/Vancouver:20261223T000000
+DTEND;TZID=America/Vancouver:20261224T000000
+DTSTAMP:20261221T154402Z
+UID:drac-incident-1830@status.alliancecan.ca
+CATEGORIES:SCHEDULED
+DESCRIPTION:From December 23\, 2026\, to January 5\, 2027\, access to the 
+ Cedar Cloud API and Dashboard will be temporarily blocked. Running virtual
+  machines will remain accessible and operational throughout this period.\n
+ This notice will be updated if additional access restrictions become neces
+ sary over the holiday break.\n= Du 23 décembre 2026 au 5 janvier 2027\, l
+ 'accès à l'API infonuagique et au tableau de bord d'Cedar sera temporair
+ ement bloqué. Les machines virtuelles en fonction demeureront accessibles
+  et opérationnelles pendant cette période.\nCette page sera mise à jour
+  si des restrictions supplémentaires devenaient nécessaires pendant la p
+ ériode des fêtes.\n\nhttps://status.alliancecan.ca/view_incident?inciden
+ t=1830
+URL:https://status.alliancecan.ca/view_incident?incident=1830
 END:VEVENT
 END:VCALENDAR
