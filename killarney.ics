@@ -280,7 +280,7 @@ SUMMARY:[Killarney] 2026-12-23 - 2027-01-05: External network shutdown - A
  rrêt du réseau externe
 DTSTART;TZID=America/Toronto:20261223T000000
 DTEND;TZID=America/Toronto:20261224T000000
-DTSTAMP:20261223T134343Z
+DTSTAMP:20261223T144401Z
 UID:drac-incident-1828@status.alliancecan.ca
 CATEGORIES:SCHEDULED
 DESCRIPTION:For security reasons\, from December 23 2026 to January 5 2027
